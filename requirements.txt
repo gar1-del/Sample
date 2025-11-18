@@ -1,0 +1,17 @@
+# FastAPI and ASGI server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# HTTP client
+httpx==0.26.0
+
+# Pydantic for data validation
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Python dotenv for environment variables
+python-dotenv==1.0.0
+
+# CORS middleware (included in fastapi, but explicit for clarity)
+# python-multipart for form data (if needed later)
+python-multipart==0.0.6
