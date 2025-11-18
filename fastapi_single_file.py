@@ -467,4 +467,6 @@ async def general_exception_handler(request, exc):
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run("fastapi_single_file:app", host="0.0.0.0", port=8000, reload=True)
+    import os
+    port = int(os.environ.get("PORT", 8000))
+    uvicorn.run("fastapi_single_file:app", host="0.0.0.0", port=port, reload=False)
